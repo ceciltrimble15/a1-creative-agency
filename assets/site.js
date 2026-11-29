@@ -34,7 +34,7 @@
     doc.addEventListener('click', function (e) {
       if (links.classList.contains('open') && !e.target.closest('.nav')) setOpen(false);
     });
-    window.addEventListener('resize', function () { if (window.innerWidth > 900) setOpen(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 1024) setOpen(false); });
   }
 
   /* ---- add a mobile-only legal-access row (Privacy / Terms) to the menu ---- */

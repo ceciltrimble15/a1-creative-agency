@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Request a Quote · A/1 Creative Agency</title>
-<meta name="description" content="Tell A/1 Creative about your business and what you want built. We'll reply with a clear plan and quote — what gets built, what it costs, and what it produces." />
+<meta name="description" content="Request a quote for websites, lead capture, booking, or automation. A/1 Creative will follow up to discuss your project’s scope, price, and timing." />
 <meta name="theme-color" content="#04070d" />
 <meta name="color-scheme" content="dark" />
 <meta name="robots" content="index, follow" />
@@ -45,66 +45,78 @@
 
 <main id="main">
   <div class="page-hero">
-    <p class="eyebrow">Request a Quote</p>
-    <h1>Tell us what you want built.</h1>
-    <p class="lede">Share where your business is now and where you want it to go. We'll reply — usually the same day — with a clear plan: what gets built, what it costs, and what it produces.</p>
+    <h1>Request a project quote</h1>
+    <p class="lede">Start with your name and email. Tell us what you need, and we’ll follow up to discuss scope, price, and timing.</p>
   </div>
 
   <section class="sec" style="border-top:0;padding-top:0">
     <div class="sec-in">
-      <form id="quote-form" class="form-wrap" novalidate aria-describedby="quote-lead">
+      <noscript><p class="form-note">To request a quote by email, contact <a href="mailto:operations@a1creativeagency.com">operations@a1creativeagency.com</a>.</p></noscript>
+      <form id="quote-form" class="form-wrap" method="post" novalidate aria-describedby="quote-lead" hidden>
         <p id="quote-lead" class="form-note" style="margin:0 0 18px">Fields marked <span style="color:var(--a1-gold)">*</span> are required. Phone is optional.</p>
         <div class="f-grid two">
           <div class="fld"><label for="q-name">Full name <span class="req">*</span></label><input id="q-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required></div>
-          <div class="fld"><label for="q-business">Business name</label><input id="q-business" name="business" type="text" autocomplete="organization" placeholder="Your business"></div>
+          <div class="fld"><label for="q-email">Email <span class="req">*</span></label><input id="q-email" name="email" type="email" autocomplete="email" placeholder="you@business.com" required></div>
         </div>
         <div class="f-grid two">
-          <div class="fld"><label for="q-email">Email <span class="req">*</span></label><input id="q-email" name="email" type="email" autocomplete="email" placeholder="you@business.com" required></div>
+          <div class="fld"><label for="q-business">Business name</label><input id="q-business" name="business" type="text" autocomplete="organization" placeholder="Your business"></div>
           <div class="fld"><label for="q-phone">Phone <span class="opt">(optional)</span></label><input id="q-phone" name="phone" type="tel" autocomplete="tel" placeholder="(513) 000-0000"></div>
         </div>
-        <div class="f-grid two">
-          <div class="fld"><label for="q-website">Current website <span class="opt">(if any)</span></label><input id="q-website" name="website" type="text" inputmode="url" placeholder="yourbusiness.com"></div>
-          <div class="fld"><label for="q-type">Business type</label>
-            <select id="q-type" name="business_type">
-              <option value="" disabled selected>Select one</option>
-              <option>General contractor / trades</option><option>Home services</option>
-              <option>Beauty / hair / salon</option><option>Cleaning services</option>
-              <option>Health / wellness</option><option>Professional services</option>
-              <option>Restaurant / food</option><option>Retail / e-commerce</option>
-              <option>Real estate</option><option>Other</option>
-            </select></div>
+        <div class="fld"><label for="q-package">Package <span class="opt">(optional)</span></label>
+          <select id="q-package" name="package">
+            <option value="">Help me choose</option>
+            <option value="quicklaunch">QuickLaunch Kit</option>
+            <option value="community">Community Access System</option>
+            <option value="growth">Growth Infrastructure</option>
+            <option value="full">Full Infrastructure Build</option>
+          </select>
         </div>
-        <div class="f-grid two">
-          <div class="fld"><label for="q-service">Service interest</label>
-            <select id="q-service" name="service">
-              <option value="" disabled selected>Select one</option>
-              <option>Website</option><option>Lead capture</option><option>Automation</option>
-              <option>Booking system</option><option>CRM</option><option>Missed-call recovery</option>
-              <option>AI systems</option><option>Full Infrastructure Build</option>
-              <option>Not sure — recommend for me</option>
-            </select></div>
-          <div class="fld"><label for="q-budget">Budget range <span class="opt">(optional)</span></label>
-            <select id="q-budget" name="budget">
-              <option value="" disabled selected>Select one</option>
-              <option>Under $500</option><option>$500 – $1,500</option><option>$1,500 – $3,500</option>
-              <option>$3,500+</option><option>Not sure yet</option>
-            </select></div>
-        </div>
-        <div class="f-grid two">
-          <div class="fld"><label for="q-timeline">Timeline</label>
-            <select id="q-timeline" name="timeline">
-              <option value="" disabled selected>Select one</option>
-              <option>As soon as possible</option><option>2–4 weeks</option>
-              <option>1–3 months</option><option>Just exploring</option>
-            </select></div>
-          <div class="fld"><label for="q-contact">Preferred contact method</label>
-            <select id="q-contact" name="contact_method">
-              <option value="" disabled selected>Select one</option>
-              <option>Email</option><option>Phone call</option><option>Text message</option>
-            </select></div>
-        </div>
-        <div class="fld"><label for="q-problem">Biggest current business problem</label><textarea id="q-problem" name="problem" placeholder="What's costing you the most time, leads, or revenue right now?"></textarea></div>
-        <div class="fld"><label for="q-message">Anything else <span class="opt">(optional)</span></label><textarea id="q-message" name="message" placeholder="Extra context, links, or questions."></textarea></div>
+        <div class="fld"><label for="q-problem">What would you like to improve?</label><textarea id="q-problem" name="problem" placeholder="What's costing you the most time, leads, or revenue right now?"></textarea></div>
+        <details class="quote-details">
+          <summary>Add project details</summary>
+          <div class="f-grid two">
+            <div class="fld"><label for="q-website">Current website <span class="opt">(if any)</span></label><input id="q-website" name="website" type="text" inputmode="url" placeholder="yourbusiness.com"></div>
+            <div class="fld"><label for="q-type">Business type</label>
+              <select id="q-type" name="business_type">
+                <option value="" disabled selected>Select one</option>
+                <option>General contractor / trades</option><option>Home services</option>
+                <option>Beauty / hair / salon</option><option>Cleaning services</option>
+                <option>Health / wellness</option><option>Professional services</option>
+                <option>Restaurant / food</option><option>Retail / e-commerce</option>
+                <option>Real estate</option><option>Other</option>
+              </select></div>
+          </div>
+          <div class="f-grid two">
+            <div class="fld"><label for="q-service">Service interest</label>
+              <select id="q-service" name="service">
+                <option value="" disabled selected>Select one</option>
+                <option>Website</option><option>Lead capture</option><option>Automation</option>
+                <option>Booking system</option><option>CRM</option><option>Missed-call recovery</option>
+                <option>AI systems</option><option>Full Infrastructure Build</option>
+                <option>Not sure — recommend for me</option>
+              </select></div>
+            <div class="fld"><label for="q-budget">Budget range <span class="opt">(optional)</span></label>
+              <select id="q-budget" name="budget">
+                <option value="" disabled selected>Select one</option>
+                <option>Under $500</option><option>$500 – $1,500</option><option>$1,500 – $3,500</option>
+                <option>$3,500+</option><option>Not sure yet</option>
+              </select></div>
+          </div>
+          <div class="f-grid two">
+            <div class="fld"><label for="q-timeline">Timeline</label>
+              <select id="q-timeline" name="timeline">
+                <option value="" disabled selected>Select one</option>
+                <option>As soon as possible</option><option>2–4 weeks</option>
+                <option>1–3 months</option><option>Just exploring</option>
+              </select></div>
+            <div class="fld"><label for="q-contact">Preferred contact method</label>
+              <select id="q-contact" name="contact_method">
+                <option value="" disabled selected>Select one</option>
+                <option>Email</option><option>Phone call</option><option>Text message</option>
+              </select></div>
+          </div>
+          <div class="fld"><label for="q-message">Anything else <span class="opt">(optional)</span></label><textarea id="q-message" name="message" placeholder="Extra context, links, or questions."></textarea></div>
+        </details>
 
         <div class="consent-box">
           <input id="q-sms" name="sms_consent" type="checkbox">
@@ -120,8 +132,8 @@
 
       <div id="quote-ok" class="form-ok" role="status" aria-live="polite">
         <div class="check">✓</div>
-        <h3>Request received</h3>
-        <p>Thanks — your quote request is in. A/1 Creative will follow up, usually the same day, with a clear plan and next steps.</p>
+        <h3 tabindex="-1">Request received</h3>
+        <p>Thanks for reaching out. We’ll follow up to discuss your project and next steps.</p>
       </div>
     </div>
   </section>
@@ -162,26 +174,40 @@
     var msg = form.querySelector('.form-msg');
     var btn = form.querySelector('.form-submit');
     var ok = document.getElementById('quote-ok');
+    var packageSelect = form.elements['package'];
+    var packageKey = new URLSearchParams(window.location.search).get('package');
+    if (packageKey && Array.from(packageSelect.options).some(function (option) { return option.value === packageKey; })) {
+      packageSelect.value = packageKey;
+    }
+
     function set(t, k) { msg.textContent = t; msg.className = 'form-msg' + (k ? ' ' + k : ''); }
     function val(n) { return (form.elements[n] && form.elements[n].value || '').trim(); }
     form.addEventListener('submit', function (e) {
       e.preventDefault(); set('', '');
-      if (!val('name') || !val('email')) { set('Please add your name and email so we can reply.', 'err'); return; }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email'))) { set('Please enter a valid email address.', 'err'); return; }
+      if (!val('name') || !val('email')) {
+        set('Please add your name and email so we can reply.', 'err');
+        form.elements[val('name') ? 'email' : 'name'].focus();
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email'))) {
+        set('Please enter a valid email address.', 'err');
+        form.elements['email'].focus();
+        return;
+      }
       var consent = form.elements['sms_consent'].checked;
       if (consent && val('phone').replace(/\D/g, '').length < 10) {
         set('Please add a valid phone number to receive text messages, or leave the SMS box unchecked.', 'err');
         form.elements['phone'].focus();
         return;
       }
-      // Business Name, SMS consent, and the structured quote answers below
-      // are each sent as their own field (per Cecil, Aug 7 2026) so they
-      // land in their own Airtable columns. "Anything else" is the only
-      // free-text field folded into Notes.
+      // Keep the existing Airtable service choices and include the visitor’s
+      // package selection in the free-text field alongside their notes.
+      var packageNote = packageSelect.value ? 'Requested package: ' + packageSelect.selectedOptions[0].text : '';
+      var message = [packageNote, val('message')].filter(Boolean).join('\n');
       var payload = {
         name: val('name'), email: val('email'), phone: val('phone'),
         businessName: val('business'),
-        service: val('service'), message: val('message'),
+        service: val('service'), message: message,
         businessType: val('business_type'),
         budgetRange: val('budget'),
         projectTimeline: val('timeline'),
@@ -199,7 +225,10 @@
         .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
         .then(function (res) {
           if (!res.ok) { var er = new Error((res.d && res.d.error) || 'Submission failed'); er.fromServer = true; throw er; }
-          form.style.display = 'none'; ok.classList.add('show'); ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          form.hidden = true;
+          ok.classList.add('show');
+          ok.querySelector('h3').focus({ preventScroll: true });
+          ok.scrollIntoView({ block: 'center' });
         })
         .catch(function (err) {
           console.error('[A1] Quote submit failed:', err);
@@ -207,6 +236,7 @@
           btn.disabled = false; btn.innerHTML = label;
         });
     });
+    form.hidden = false;
   })();
 </script>
 </body>

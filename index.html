@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>A/1 Creative — Get Plugged In</title>
-<meta name="description" content="A/1 Creative Agency builds the infrastructure that powers your business — websites, automation, lead capture, booking, CRM, call routing, and AI systems." />
+<title>Cincinnati Web Design &amp; Lead Capture | A/1 Creative Agency</title>
+<meta name="description" content="A/1 Creative builds websites, lead capture, booking and follow-up systems for small businesses in Cincinnati and across the U.S. Website builds start at $500." />
 <meta name="theme-color" content="#04070d" />
 <meta name="color-scheme" content="dark" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://a1creativeagency.com/" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="A/1 Creative — Get Plugged In" />
-<meta property="og:description" content="We build the infrastructure that powers your business." />
+<meta property="og:title" content="Cincinnati Web Design &amp; Lead Capture | A/1 Creative Agency" />
+<meta property="og:description" content="Websites, booking and follow-up for small businesses. Explore the QuickLaunch Kit, starting at $500." />
 <meta property="og:url" content="https://a1creativeagency.com/" />
 <meta property="og:image" content="https://a1creativeagency.com/brand/a1-logo-official.png" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -95,25 +95,29 @@
      light overlays (glow + one sweep) animate. Nothing is redrawn,
      traced, sliced, replaced, or reinterpreted.
 
-     Deliberate single dark "stage" world. Self-contained: no webfonts,
+     Royal-blue stage with a dark backdrop behind the logo. Self-contained: no webfonts,
      no forms, no integrations; the only asset is the local logo file.
      ============================================================ */
   :root{
     --a1-black:#04070d; --a1-navy:#0a1626; --a1-coal:#0b1322;
     --a1-graphite:#1a1d26; --a1-steel:#2a2f3c;
-    --a1-silver-0:#f6f8fc; --a1-silver-1:#e7ecf3; --a1-silver-2:#a8b0c2; --a1-silver-3:#525a6c;
-    --a1-blue-soft:#9cc6ff; --a1-blue:#2a82ff; --a1-blue-deep:#0b3f9d;
+    --a1-silver-0:#f6f8fc; --a1-silver-1:#e7ecf3; --a1-silver-2:#c3cfea; --a1-silver-3:#a9b9d8;
+    --a1-royal:#4169e1; --a1-royal-deep:#173684;
+    --a1-blue-soft:#bad9ff; --a1-blue:#2a82ff; --a1-blue-deep:#0b3f9d;
     --a1-gold-soft:#ffe7a8; --a1-gold:#dfb346; --a1-gold-deep:#876514;
-    --a1-body:#cdd3df;
+    --a1-body:#e2eaff;
+    --a1-page:radial-gradient(ellipse at 50% 0%, var(--a1-royal-deep), transparent 70%), #101c3b;
+    --a1-panel:linear-gradient(160deg,#223d76,#17284d);
+    --a1-gold-button:linear-gradient(155deg,var(--a1-gold-soft),#edbd51);
     --font-display:"Space Grotesk","SF Pro Display",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     --edge:clamp(20px,5vw,64px);
-    --line:rgba(120,150,200,.16);
+    --line:rgba(159,190,255,.26);
   }
   *,*::before,*::after{box-sizing:border-box}
   html,body{margin:0;height:100%}
   body{
-    background:radial-gradient(120% 90% at 50% 6%, #10192b 0%, #070b14 46%, #03050b 78%, #000 100%);
+    background:var(--a1-page);
     color:var(--a1-body); font-family:var(--font-body);
     -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
     min-height:100svh; overflow-x:hidden;
@@ -141,15 +145,17 @@
   .wrap{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;
     align-items:center;justify-content:center;gap:clamp(10px,1.4vh,15px);
     padding:calc(env(safe-area-inset-top) + 26px) var(--edge) calc(env(safe-area-inset-bottom) + 26px);
-    text-align:center}
+    text-align:center;
+    background:radial-gradient(ellipse at 79% 14%,color-mix(in srgb,var(--a1-royal) 56%,transparent),transparent 55%),
+      linear-gradient(147deg,#2147ab 0%,#173684 46%,#11234d 100%)}
 
   /* brand kicker (not a status label) */
   .kicker{display:inline-flex;align-items:center;gap:9px;
     font-family:var(--font-display);font-size:clamp(10px,1.35vw,12px);
-    letter-spacing:.32em;text-transform:uppercase;color:var(--a1-silver-2);
-    padding:7px 15px;border:1px solid var(--line);border-radius:999px;
+    letter-spacing:.32em;text-transform:uppercase;color:var(--a1-gold-soft);
+    margin:0;padding:7px 15px;border:1px solid rgba(223,179,70,.48);border-radius:999px;
     background:linear-gradient(180deg,rgba(20,30,48,.5),rgba(8,12,22,.5));backdrop-filter:blur(4px)}
-  .kicker .dot{width:6px;height:6px;border-radius:50%;background:#2a82ff;box-shadow:0 0 9px 1px rgba(42,130,255,.6)}
+  .kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--a1-gold);box-shadow:0 0 9px 1px rgba(223,179,70,.6)}
 
   /* connective spine node between hero beats */
   .link{position:relative;width:1px;height:clamp(13px,1.9vh,20px);
@@ -161,9 +167,11 @@
 
   /* ---- official logo (ONE intact PNG + whole-mark power-on) ---- */
   .logo-slot{position:relative;display:flex;flex-direction:column;align-items:center}
-  .logo{position:relative;width:min(38vh,264px);aspect-ratio:1/1;display:block;
+  .logo{position:relative;width:min(31vh,228px);aspect-ratio:1/1;display:block;
     filter:drop-shadow(0 22px 46px rgba(0,0,0,.55))}
   @media (max-width:560px){ .logo{width:min(27vh,188px)} }
+  .logo::before{content:"";position:absolute;inset:-14%;border-radius:50%;
+    background:radial-gradient(ellipse,#04070d 19%,#081329 46%,transparent 72%)}
   .logo .mark{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;
     display:block;pointer-events:none;-webkit-user-select:none;user-select:none;opacity:1;filter:none}
   .logo .glow{position:absolute;left:50%;top:33%;width:74%;height:74%;
@@ -185,12 +193,14 @@
   .replay svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
   h1{margin:0;font-family:var(--font-display);font-weight:800;
-    font-size:clamp(2.5rem,7.8vw,4.9rem);line-height:.98;letter-spacing:-.035em;
+    font-size:clamp(2.35rem,6.4vw,4.35rem);line-height:.98;letter-spacing:-.035em;
     text-wrap:balance;color:var(--a1-silver-0)}
-  h1 .glow-word{background:linear-gradient(180deg,#eaf3ff 0%,#9cc6ff 55%,#2a82ff 100%);
+  h1 .glow-word{background:linear-gradient(180deg,#fff4cc 0%,#ffe7a8 55%,#edbd51 100%);
     -webkit-background-clip:text;background-clip:text;color:transparent}
-  .lede{margin:0;font-size:clamp(1.02rem,2.2vw,1.42rem);color:var(--a1-silver-1);
-    font-weight:500;max-width:32ch;line-height:1.32;text-wrap:balance}
+  #home-title{max-width:23ch}
+  #proof{scroll-margin-top:72px}
+  .lede{margin:0;font-size:clamp(1.02rem,2.2vw,1.2rem);color:var(--a1-silver-1);
+    font-weight:500;max-width:58ch;line-height:1.4;text-wrap:balance}
 
   /* ---- CTAs: one related pair, tightly grouped ---- */
   .cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
@@ -199,15 +209,15 @@
     padding:14px 24px;border-radius:12px;min-height:52px;display:inline-flex;align-items:center;gap:10px;
     text-decoration:none;transition:transform .16s ease,box-shadow .22s ease,background .22s ease,border-color .22s ease}
   .btn:active{transform:translateY(1px)}
-  .btn-primary{color:#eaf3ff;border:1px solid #2a82ff;
-    background:linear-gradient(180deg,#3a8dff 0%,#2a82ff 46%,#0b3f9d 100%);
-    box-shadow:0 10px 30px -8px rgba(42,130,255,.6),inset 0 1px 0 rgba(255,255,255,.25)}
-  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px -8px rgba(42,130,255,.8),inset 0 1px 0 rgba(255,255,255,.3)}
+  .btn-primary,.btn-gold{color:var(--a1-black);border:1px solid var(--a1-gold);
+    background:var(--a1-gold-button);
+    box-shadow:0 10px 30px -10px rgba(223,179,70,.5),inset 0 1px 0 rgba(255,255,255,.35)}
+  .btn-primary:hover,.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 40px -10px rgba(223,179,70,.7)}
   .btn-ghost{color:var(--a1-silver-1);border:1px solid rgba(156,198,255,.28);
-    background:linear-gradient(180deg,rgba(22,32,52,.6),rgba(10,16,28,.6))}
+    background:#183570}
   .btn-ghost:hover{transform:translateY(-2px);border-color:rgba(156,198,255,.55);color:#fff;box-shadow:0 12px 30px -12px rgba(42,130,255,.4)}
   .btn .arrow{transition:transform .18s ease}
-  .btn-primary:hover .arrow{transform:translateX(3px)}
+  .btn:hover .arrow{transform:translateX(3px)}
   .btn:focus-visible{outline:2px solid var(--a1-blue-soft);outline-offset:3px}
   .btn-sm{min-height:42px;padding:10px 18px;font-size:.9rem;border-radius:10px}
 
@@ -217,7 +227,7 @@
     background:#0a1120;border:1px solid var(--line);border-radius:14px;overflow:hidden;
     box-shadow:0 18px 50px -24px rgba(0,0,0,.7)}
   .infra .sys{display:flex;align-items:center;justify-content:center;gap:9px;
-    padding:13px 14px;background:linear-gradient(180deg,rgba(13,20,34,.95),rgba(9,14,24,.95));
+    padding:13px 14px;background:var(--a1-panel);
     box-shadow:0 0 0 1px var(--line);
     font-family:var(--font-display);font-size:clamp(12px,1.5vw,13.5px);letter-spacing:.02em;
     color:var(--a1-silver-1);transition:background .25s,color .25s}
@@ -255,7 +265,7 @@
   @keyframes powerGlow{0%{opacity:.04}55%{opacity:.85}100%{opacity:.16}}
   @keyframes breathe{0%,100%{opacity:.12}50%{opacity:.2}}
   @keyframes rise{0%{opacity:0;transform:translateY(18px)}100%{opacity:1;transform:none}}
-  @keyframes dotBoot{0%{background:#20304c;box-shadow:0 0 0 0 rgba(42,130,255,0)}100%{background:#2a82ff;box-shadow:0 0 10px 2px rgba(42,130,255,.6)}}
+  @keyframes dotBoot{0%{background:#20304c;box-shadow:0 0 0 0 rgba(42,130,255,0)}100%{background:var(--a1-gold);box-shadow:0 0 10px 2px rgba(223,179,70,.6)}}
   @keyframes traceUp{0%{opacity:0}100%{opacity:.5}}
 
   @media (prefers-reduced-motion:reduce){
@@ -263,20 +273,18 @@
     .is-animating .kicker .dot,.is-animating .reveal,.is-animating .circuit{animation:none !important}
     .logo .mark{opacity:1;filter:none}.glow{opacity:.14}.sweep{opacity:0}
     .reveal{opacity:1;transform:none}
-    .kicker .dot{background:#2a82ff;box-shadow:0 0 10px 1px rgba(42,130,255,.6)}
+    .kicker .dot{background:var(--a1-gold);box-shadow:0 0 10px 1px rgba(223,179,70,.6)}
     .replay{display:none}
   }
 
   /* ============================================================
      HOMEPAGE SECTIONS (below the locked hero).
-     Additive only — same dark navy / electric-blue / silver /
-     restrained-gold system, reusing the hero's tokens, fonts,
-     and .btn styles. Mobile-first; restrained motion (hover only).
+     Shared royal-blue and gold palette, fonts, and button styles.
      ============================================================ */
   .sec{position:relative;z-index:1;padding:clamp(52px,8.5vw,100px) var(--edge);
     border-top:1px solid rgba(120,150,200,.09)}
   .sec-in{max-width:1120px;margin:0 auto}
-  .sec-alt{background:linear-gradient(180deg,rgba(9,16,30,.5),rgba(6,11,20,.5))}
+  .sec-alt{background:linear-gradient(130deg,#1a3987,#142955)}
 
   .sec-head{text-align:center;max-width:660px;margin:0 auto clamp(28px,4.5vw,50px)}
   .eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:var(--font-display);
@@ -284,6 +292,7 @@
     color:var(--a1-silver-2);margin:0 0 15px}
   .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:#2a82ff;
     box-shadow:0 0 8px 1px rgba(42,130,255,.5)}
+  .eyebrow.gold{color:var(--a1-gold-soft)}
   .eyebrow.gold::before{background:#dfb346;box-shadow:0 0 8px 1px rgba(223,179,70,.45)}
   .sec-title{margin:0;font-family:var(--font-display);font-weight:700;
     font-size:clamp(1.7rem,4.4vw,2.5rem);line-height:1.09;letter-spacing:-.022em;
@@ -292,7 +301,7 @@
     line-height:1.5;color:var(--a1-silver-2);text-wrap:balance}
 
   .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(232px,1fr))}
-  .card{position:relative;background:linear-gradient(180deg,rgba(13,20,34,.92),rgba(9,14,24,.92));
+  .card{position:relative;background:var(--a1-panel);
     border:1px solid var(--line);border-radius:14px;padding:22px 20px;text-align:left;
     box-shadow:0 18px 50px -30px rgba(0,0,0,.8);
     transition:transform .2s ease,border-color .25s ease,background .25s ease}
@@ -384,7 +393,7 @@
   /* portfolio cards (Proof of Work) */
   .pgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
   .pcard{position:relative;display:flex;flex-direction:column;text-decoration:none;color:inherit;
-    background:linear-gradient(180deg,rgba(13,20,34,.92),rgba(9,14,24,.92));
+    background:var(--a1-panel);
     border:1px solid var(--line);border-radius:16px;overflow:hidden;
     box-shadow:0 18px 50px -30px rgba(0,0,0,.8);transition:transform .2s,border-color .25s,box-shadow .25s}
   .pcard:hover{transform:translateY(-4px);border-color:rgba(156,198,255,.35);box-shadow:0 26px 60px -30px rgba(0,0,0,.9)}
@@ -412,12 +421,12 @@
   .final .cta-row{margin-top:clamp(22px,3vw,30px)}
 
   /* ---- global sticky header (shared across the site) ---- */
-  .skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:var(--a1-blue);color:#fff;
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:var(--a1-gold);color:var(--a1-black);
     padding:10px 16px;border-radius:0 0 8px 0;font-family:var(--font-display);font-weight:600}
   .skip-link:focus{left:0}
-  .site-header{position:sticky;top:0;z-index:50;background:rgba(6,10,18,.62);
+  .site-header{position:sticky;top:0;z-index:50;background:rgba(4,7,13,.96);
     backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-    border-bottom:1px solid transparent;transition:background .25s,border-color .25s}
+    border-bottom:1px solid rgba(223,179,70,.27);transition:background .25s,border-color .25s}
   .site-header.scrolled{background:rgba(5,8,15,.92);border-bottom-color:var(--line)}
   .nav{max-width:1120px;margin:0 auto;min-height:64px;display:flex;align-items:center;gap:16px;padding:8px var(--edge)}
   .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;flex:none;
@@ -426,12 +435,15 @@
   .brand .bt{font-size:1.02rem;line-height:1}
   .brand .bt small{display:block;font-family:var(--font-body);font-weight:500;font-size:.62rem;
     letter-spacing:.22em;text-transform:uppercase;color:var(--a1-silver-3);margin-top:2px}
-  .nav-links{display:flex;align-items:center;gap:2px;margin-left:auto;list-style:none;padding:0}
+  .nav-links{display:flex;align-items:center;gap:2px;margin:0 0 0 auto;list-style:none;padding:0}
   .nav-links a{display:inline-flex;align-items:center;height:38px;padding:0 12px;border-radius:8px;
     font-family:var(--font-display);font-size:.9rem;font-weight:500;color:var(--a1-silver-2);text-decoration:none;transition:color .18s,background .18s}
   .nav-links a:hover{color:#fff;background:rgba(120,150,200,.08)}
   .nav-links a[aria-current="page"]{color:var(--a1-blue-soft)}
   .nav-cta{margin-left:8px}
+  .nav-cta .btn-primary{color:var(--a1-black)}
+  .nav-cta .btn-primary[aria-current="page"]{color:var(--a1-black);background:var(--a1-gold-button);box-shadow:none}
+  .nav-cta .btn-primary:hover{background:var(--a1-gold-soft)}
   .nav-legal{display:none}
   .nav-toggle{display:none;flex:none;margin-left:auto;width:44px;height:44px;padding:0;
     align-items:center;justify-content:center;background:rgba(14,22,38,.6);border:1px solid var(--line);
@@ -440,7 +452,7 @@
   .nav-toggle .x{display:none}
   .nav-toggle[aria-expanded="true"] .burger{display:none}
   .nav-toggle[aria-expanded="true"] .x{display:block}
-  @media (max-width:900px){
+  @media (max-width:1024px){
     .nav-links{position:fixed;inset:64px 0 auto 0;flex-direction:column;align-items:stretch;gap:1px;margin:0;
       padding:8px var(--edge) calc(env(safe-area-inset-bottom) + 16px);background:rgba(5,8,15,.985);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
       border-bottom:1px solid var(--line);box-shadow:0 24px 44px -22px rgba(0,0,0,.85);transform:translateY(-8px);opacity:0;visibility:hidden;pointer-events:none;
@@ -516,14 +528,14 @@
         <li><a href="/assessment">Assessment</a></li>
         <li><a href="/about">About</a></li>
         <li><a href="/contact">Contact</a></li>
-        <li class="nav-cta"><a class="btn btn-primary btn-sm" href="/quote">Start Your Upgrade</a></li>
+        <li class="nav-cta"><a class="btn btn-primary btn-sm" href="/quote">Request a Quote</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-  <section class="wrap" aria-label="A/1 Creative Agency — Get Plugged In">
-    <p class="kicker reveal r1"><span class="dot"></span>Infrastructure&nbsp;·&nbsp;Intelligence&nbsp;·&nbsp;Systems</p>
+  <section class="wrap" aria-labelledby="home-title">
+    <p class="kicker"><span class="dot"></span>Get Plugged In</p>
 
     <!-- OFFICIAL A/1 CREATIVE LOGO — exact artwork, used INTACT (single un-clipped <img>). -->
     <div class="logo-slot">
@@ -541,14 +553,14 @@
 
     <span class="link" aria-hidden="true"></span>
 
-    <h1 class="reveal r2">Get <span class="glow-word">Plugged&nbsp;In</span></h1>
-    <p class="lede reveal r2">We build the infrastructure that powers your business.</p>
+    <h1 id="home-title">Websites and <span class="glow-word">lead capture</span> for small businesses</h1>
+    <p class="lede">Give customers a clear way to call, request a quote, or book. We connect those inquiries to the tools you use to follow up. Based in Cincinnati.</p>
 
     <span class="link reveal r3" aria-hidden="true"></span>
 
-    <div class="cta-row reveal r3">
-      <a class="btn btn-primary" href="/quote">Start Your Upgrade <span class="arrow">&rarr;</span></a>
-      <a class="btn btn-ghost" href="/assessment">Take the Assessment</a>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="/quote">Request a Quote <span class="arrow">&rarr;</span></a>
+      <a class="btn btn-ghost" href="#proof">See Our Work</a>
     </div>
 
     <div class="infra reveal r5" role="list" aria-label="The systems we connect and power">
@@ -559,6 +571,69 @@
       <div class="sys" role="listitem"><span class="node"></span>CRM</div>
       <div class="sys" role="listitem"><span class="node"></span>Call Routing &amp; Follow-Up</div>
       <div class="sys" role="listitem"><span class="node"></span>AI Systems</div>
+    </div>
+  </section>
+
+  <!-- ==================== PROOF OF WORK ==================== -->
+  <section class="sec" id="proof" aria-labelledby="proof-title">
+    <div class="sec-in">
+      <div class="sec-head">
+        <p class="eyebrow gold">Proof of Work</p>
+        <h2 class="sec-title" id="proof-title">Real businesses, running on real builds.</h2>
+        <p class="sec-sub">A look at what we've actually built and connected — open any project to see the work.</p>
+      </div>
+      <div class="pgrid">
+        <a class="pcard" href="/work/trhue-hair-care">
+          <span class="shot"><img src="/assets/portfolio/trhue-hair-care.jpg" alt="TRHUE Haircare website — Where Beauty Meets Confidence" loading="lazy" width="800" height="517" /></span>
+          <span class="pbody">
+            <span class="pindustry">Hair Care · Client Project</span>
+            <h3>TRHUE Haircare</h3>
+            <span class="pwhat">Our first client project — a branded website presenting TRHUE’s hair care services and giving prospective customers a clear next step.</span>
+            <span class="pchips"><span>Website design</span><span>Brand presentation</span><span>Service menu</span></span>
+            <span class="pcta">View case study <span class="arrow">&rarr;</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/work/earths-clean-and-pure">
+          <span class="shot"><img src="/assets/portfolio/earths-clean-and-pure.jpg" alt="Earth’s Clean &amp; Pure (EC&amp;P) website" loading="lazy" width="1008" height="630" /></span>
+          <span class="pbody">
+            <span class="pindustry">Food &amp; beverage</span>
+            <h3>Earth’s Clean &amp; Pure (EC&amp;P)</h3>
+            <span class="pwhat">A Cincinnati sea moss storefront where customers can explore drinks and gels, find local pickup information, or ask about wholesale orders.</span>
+            <span class="pcta">View case study <span class="arrow">&rarr;</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/work/asaya">
+          <span class="shot"><img src="/assets/portfolio/asaya.jpg" alt="ASAYA Behavioral Health and Wellness website" loading="lazy" width="1008" height="630" /></span>
+          <span class="pbody">
+            <span class="pindustry">Behavioral health</span>
+            <h3>ASAYA Behavioral Health and Wellness</h3>
+            <span class="pwhat">A Cincinnati practice website that helps visitors learn about care, meet the provider, and request an appointment through TherapyPortal.</span>
+            <span class="pcta">View case study <span class="arrow">&rarr;</span></span>
+          </span>
+        </a>
+        <a class="pcard" href="/work/a-touch-of-feather">
+          <span class="shot"><img src="assets/portfolio/a-touch-of-feather.jpg" alt="A Touch of Feather website — Craftsmanship Built To Last" loading="lazy" width="800" height="433" /></span>
+          <span class="pbody">
+            <span class="pindustry">General Contractor</span>
+            <h3>A Touch of Feather</h3>
+            <span class="pwhat">A portfolio-driven website that matches high-end craftsmanship and opens an inquiry pathway for estimates.</span>
+            <span class="pcta">View case study <span class="arrow">&rarr;</span></span>
+          </span>
+        </a>
+        <a class="pcard" href="/work/a1-suppliers">
+          <span class="shot brandtile"><img src="assets/portfolio/a1-suppliers-logo.png" alt="A/1 Suppliers logo" loading="lazy" width="500" height="500" /></span>
+          <span class="ptag">Affiliated Project</span>
+          <span class="pbody">
+            <span class="pindustry">Nonprofit / Youth &amp; Community Outreach</span>
+            <h3>A/1 Suppliers</h3>
+            <span class="pwhat">Affiliated Community Infrastructure Project — website, enrollment and donation pathways, and the operational systems behind the scenes.</span>
+            <span class="pcta">View case study <span class="arrow">&rarr;</span></span>
+          </span>
+        </a>
+      </div>
+      <p class="center" style="margin-top:26px"><a class="btn btn-ghost" href="/work">View all work <span class="arrow">&rarr;</span></a></p>
     </div>
   </section>
 
@@ -675,8 +750,8 @@
     <div class="sec-in">
       <div class="sec-head">
         <p class="eyebrow gold">Services &amp; Pricing</p>
-        <h2 class="sec-title" id="pricing-title">Pick the level of infrastructure your business is ready for.</h2>
-        <p class="sec-sub">Start where you are. Each tier is a foundation you can build on as you grow.</p>
+        <h2 class="sec-title" id="pricing-title">Website and automation packages</h2>
+        <p class="sec-sub">Start with a one-page website or connect your booking, follow-up, and customer tracking.</p>
       </div>
       <div class="grid tiers" role="list">
         <div class="card tier tier-blue" role="listitem">
@@ -685,28 +760,28 @@
           <p>A fast, professional web presence that gets your business online and credible.</p>
           <ul><li>One mobile-ready page, up to six sections</li><li>Quote form to one inbox + click-to-call</li><li>One consolidated revision</li></ul>
           <p><a href="/pricing#quicklaunch-details">See scope, exclusions, and next steps</a></p>
-          <a class="btn btn-ghost btn-sm" href="/quote">Request this build <span class="arrow">&rarr;</span></a>
+          <a class="btn btn-ghost btn-sm" href="/quote?package=quicklaunch">Request QuickLaunch <span class="arrow">&rarr;</span></a>
         </div>
         <div class="card tier tier-blue" role="listitem">
           <h3>Community Access System</h3>
           <p class="price">$1,500</p>
           <p>Website plus lead capture and booking — the core system that turns visitors into booked customers.</p>
           <ul><li>Multi-section website</li><li>Lead or enrollment capture</li><li>Booking and routing setup</li></ul>
-          <a class="btn btn-ghost btn-sm" href="/quote">Request this build <span class="arrow">&rarr;</span></a>
+          <a class="btn btn-ghost btn-sm" href="/quote?package=community">Request Community Access <span class="arrow">&rarr;</span></a>
         </div>
         <div class="card tier tier-gold" role="listitem">
           <h3>Growth Infrastructure</h3>
           <p class="price">$3,500+</p>
           <p>Automation, CRM, and call follow-up working together to capture and keep revenue.</p>
           <ul><li>Connected CRM workflow</li><li>Lead-routing automation</li><li>Operational reporting</li></ul>
-          <a class="btn btn-gold btn-sm" href="/quote">Build my system <span class="arrow">&rarr;</span></a>
+          <a class="btn btn-gold btn-sm" href="/quote?package=growth">Request Growth Infrastructure <span class="arrow">&rarr;</span></a>
         </div>
         <div class="card tier tier-gold" role="listitem">
           <h3>Full Infrastructure Build</h3>
           <p class="price">Custom</p>
           <p>A complete, end-to-end revenue-infrastructure build tailored to how your business runs.</p>
           <ul><li>Custom system architecture</li><li>Automation and AI workflows</li><li>Launch, training, and support</li></ul>
-          <a class="btn btn-gold btn-sm" href="/quote">Plan the build <span class="arrow">&rarr;</span></a>
+          <a class="btn btn-gold btn-sm" href="/quote?package=full">Request a Custom Build <span class="arrow">&rarr;</span></a>
         </div>
       </div>
     </div>
@@ -768,69 +843,6 @@
     </div>
   </section>
 
-  <!-- ==================== PROOF OF WORK ==================== -->
-  <section class="sec" id="proof" aria-labelledby="proof-title">
-    <div class="sec-in">
-      <div class="sec-head">
-        <p class="eyebrow gold">Proof of Work</p>
-        <h2 class="sec-title" id="proof-title">Real businesses, running on real builds.</h2>
-        <p class="sec-sub">A look at what we've actually built and connected — open any project to see the work.</p>
-      </div>
-      <div class="pgrid">
-        <a class="pcard" href="/work/trhue-hair-care">
-          <span class="shot"><img src="/assets/portfolio/trhue-hair-care.jpg" alt="TRHUE Haircare website — Where Beauty Meets Confidence" loading="lazy" width="800" height="517" /></span>
-          <span class="pbody">
-            <span class="pindustry">Hair Care · Client Project</span>
-            <h3>TRHUE Haircare</h3>
-            <span class="pwhat">Our first client project — a branded website presenting TRHUE’s hair care services and giving prospective customers a clear next step.</span>
-            <span class="pchips"><span>Website design</span><span>Brand presentation</span><span>Service menu</span></span>
-            <span class="pcta">View case study <span class="arrow">&rarr;</span></span>
-          </span>
-        </a>
-
-        <a class="pcard" href="/work/earths-clean-and-pure">
-          <span class="shot"><img src="/assets/portfolio/earths-clean-and-pure.jpg" alt="Earth’s Clean &amp; Pure (EC&amp;P) website" loading="lazy" width="1008" height="630" /></span>
-          <span class="pbody">
-            <span class="pindustry">Food &amp; beverage</span>
-            <h3>Earth’s Clean &amp; Pure (EC&amp;P)</h3>
-            <span class="pwhat">A Cincinnati sea moss storefront where customers can explore drinks and gels, find local pickup information, or ask about wholesale orders.</span>
-            <span class="pcta">View case study <span class="arrow">&rarr;</span></span>
-          </span>
-        </a>
-
-        <a class="pcard" href="/work/asaya">
-          <span class="shot"><img src="/assets/portfolio/asaya.jpg" alt="ASAYA Behavioral Health and Wellness website" loading="lazy" width="1008" height="630" /></span>
-          <span class="pbody">
-            <span class="pindustry">Behavioral health</span>
-            <h3>ASAYA Behavioral Health and Wellness</h3>
-            <span class="pwhat">A Cincinnati practice website that helps visitors learn about care, meet the provider, and request an appointment through TherapyPortal.</span>
-            <span class="pcta">View case study <span class="arrow">&rarr;</span></span>
-          </span>
-        </a>
-        <a class="pcard" href="/work/a-touch-of-feather">
-          <span class="shot"><img src="assets/portfolio/a-touch-of-feather.jpg" alt="A Touch of Feather website — Craftsmanship Built To Last" loading="lazy" width="800" height="433" /></span>
-          <span class="pbody">
-            <span class="pindustry">General Contractor</span>
-            <h3>A Touch of Feather</h3>
-            <span class="pwhat">A portfolio-driven website that matches high-end craftsmanship and opens an inquiry pathway for estimates.</span>
-            <span class="pcta">View case study <span class="arrow">&rarr;</span></span>
-          </span>
-        </a>
-        <a class="pcard" href="/work/a1-suppliers">
-          <span class="shot brandtile"><img src="assets/portfolio/a1-suppliers-logo.png" alt="A/1 Suppliers logo" loading="lazy" width="500" height="500" /></span>
-          <span class="ptag">Affiliated Project</span>
-          <span class="pbody">
-            <span class="pindustry">Nonprofit / Youth &amp; Community Outreach</span>
-            <h3>A/1 Suppliers</h3>
-            <span class="pwhat">Affiliated Community Infrastructure Project — website, enrollment and donation pathways, and the operational systems behind the scenes.</span>
-            <span class="pcta">View case study <span class="arrow">&rarr;</span></span>
-          </span>
-        </a>
-      </div>
-      <p class="center" style="margin-top:26px"><a class="btn btn-ghost" href="/work">View all work <span class="arrow">&rarr;</span></a></p>
-    </div>
-  </section>
-
   <!-- ==================== FINAL CTA ==================== -->
   <section class="sec sec-alt final" aria-labelledby="cta-title">
     <div class="sec-in">
@@ -840,7 +852,7 @@
         <p class="sec-sub">Let's find the gaps and build the system that closes them.</p>
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="/quote">Start Your Upgrade <span class="arrow">&rarr;</span></a>
+        <a class="btn btn-primary" href="/quote">Request a Quote <span class="arrow">&rarr;</span></a>
         <a class="btn btn-ghost" href="/assessment">Take the Assessment</a>
       </div>
     </div>
